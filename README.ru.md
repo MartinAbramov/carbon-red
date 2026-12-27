@@ -6,7 +6,7 @@
 
 **[Скачать carbon-red.apk](https://github.com/MartinAbramov/carbon-red/raw/main/carbon-red.apk)** · версия 3.4 · Android 7.0 и новее
 
-[![Boosty](https://img.shields.io/badge/Boosty-%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C-F15F2C)](https://boosty.to/martinabr/donate)
+[![Поддержать на Boosty](.github/donate-ru.svg)](https://boosty.to/martinabr/donate)
 
 ![Меню](screenshots/ru-1-menu.png)
 

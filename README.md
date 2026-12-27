@@ -6,7 +6,7 @@ A free home screen for Android head units in a strict black and red style that s
 
 **[Download carbon-red.apk](https://github.com/MartinAbramov/carbon-red/raw/main/carbon-red.apk)** · version 3.4 · Android 7.0 or newer
 
-[![Boosty](https://img.shields.io/badge/Boosty-Support%20the%20project-F15F2C)](https://boosty.to/martinabr/donate)
+[![Support on Boosty](.github/donate-en.svg)](https://boosty.to/martinabr/donate)
 
 ![Menu](screenshots/en-1-menu.png)
 
