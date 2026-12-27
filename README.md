@@ -24,6 +24,12 @@ A free home screen for Android head units in a strict black and red style that s
 
 ## Map on the cluster
 
+![The head unit and the cluster in the car](photos/cabin.jpg)
+
+| Map between the dials | Map across the cluster |
+|---|---|
+| ![Map between the dials](photos/dials.jpg) | ![Map across the cluster](photos/full-map.jpg) |
+
 ![Choosing what to show](screenshots/en-6-frame.png)
 
 You choose a part of the head unit's screen with a frame, and the app sends it to the cluster over AirPlay. The map can come from CarPlay, Android Auto or any navigation app.
